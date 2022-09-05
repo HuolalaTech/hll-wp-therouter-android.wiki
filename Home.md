@@ -2,6 +2,10 @@
 
 ![hll](uploads/image/hll.png)
 
+### 加入 TheRouter 官方微信群
+
+<img src="https://kymjs.com/therouter/wx/therouter.jpg" width="40%" alt="TheRouter官方微信群：https://kymjs.com/therouter/wx" />
+
 ### 功能介绍  
 
 TheRouter 核心功能具备四大能力：  
