@@ -4,7 +4,7 @@
 
 ### 加入 TheRouter 官方微信群
 
-<img src="https://kymjs.com/therouter/wx/therouter.jpg" width="40%" alt="TheRouter官方微信群：https://kymjs.com/therouter/wx" />
+<img src="https://kymjs.com/therouter/wx/therouter_wx.jpg" width="40%" alt="TheRouter官方微信群：https://kymjs.com/therouter/wx" />
 
 ### 功能介绍  
 
